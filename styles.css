@@ -64,9 +64,11 @@
   --gold: #c9a65c;
   --gold-hover: #b8934a;
   --gold-text: #8a6d1d;
-  /* The logo's own navy: its bars and lettering, and the results band. */
+  /* The logo's own navy: its B and BALK, and the results band. */
   --navy: #1f3f77;
-  --logo-muted: #7a7f88;
+  /* INVEST in the logo, semi-bold: a mid gold between --gold and --gold-text,
+     chosen for the new logo (November 2026). */
+  --gold-logo: #ad8a3a;
 
   --font-body: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
   --font-display: "Source Serif 4", Georgia, serif;
@@ -190,12 +192,12 @@ section[id] {
 }
 
 .brand-mark {
-  width: 30px;
-  height: 32px;
+  width: 29px;
+  height: 34px;
   flex-shrink: 0;
 }
 
-.brand-bar {
+.brand-b {
   fill: var(--navy);
 }
 
@@ -216,10 +218,10 @@ section[id] {
 
 .brand-line-accent {
   margin-top: 3px;
-  color: var(--logo-muted);
+  color: var(--gold-logo);
   font-family: var(--font-body);
   font-size: 12px;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.22em;
 }
 
@@ -874,8 +876,8 @@ main {
 }
 
 .footer-brand .brand-mark {
-  width: 16px;
-  height: 17px;
+  width: 15px;
+  height: 18px;
 }
 
 /* As wide as a paper's column, so on its page the small print lines up with
