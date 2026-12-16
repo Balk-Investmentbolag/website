@@ -19,13 +19,22 @@
     <pattern id="etch" width="7" height="7" patternUnits="userSpaceOnUse">
       <path d="M0 0V7M3.5 0V7" stroke="#bce3f4" stroke-opacity=".38" stroke-width=".7"/>
     </pattern>
+    <path id="wires" d="M-60-36h-66l-24-24h-70M-60-8h-115l-27 27h-72M-60 20h-27l-44 44h-33l-32 32h-102"/>
+    <g id="signal" fill="none" stroke-dasharray="27 300" stroke-linecap="round">
+      <use xlink:href="#wires" stroke="#ffc442" stroke-width="8" opacity=".35"/>
+      <use xlink:href="#wires" stroke="#fff1bc" stroke-width="2.8"/>
+    </g>
+    <g id="signals" transform="matrix(.92 .5175 -.92 .5175 180 134)">
+      <use xlink:href="#signal"/><use xlink:href="#signal" transform="rotate(90)"/>
+      <use xlink:href="#signal" transform="rotate(180)"/><use xlink:href="#signal" transform="rotate(270)"/>
+    </g>
     <g id="traces" fill="none" stroke="#83a6b8" stroke-width=".85">
       <path d="M-60-50h-52l-42-42h-142M-60-43h-58l-34-34h-24M-60-36h-66l-24-24h-70l-50 50
                M-60-29h-86l-16-16h-56M-60-22h-92l-9-9h-59l-31 31M-60-15h-122l-24 24h-42
                M-60-8h-115l-27 27h-72M-60-1h-66l-15 15h-6M-60 6h-46l-32 32h-35l-40 40h-55
                M-60 13h-39l-37 37h-27M-60 20h-27l-44 44h-33l-32 32h-102
                M-60 27h-14l-52 52h-32l-31 31h-92M-60 34h-9l-22 22M-60 41h-3l-21 21"/>
-      <path stroke="#d4b46a" d="M-60-36h-66l-24-24h-70M-60-8h-115l-27 27h-72M-60 20h-27l-44 44h-33l-32 32h-102"/>
+      <use xlink:href="#wires" stroke="#d4b46a"/>
       <g fill="#e1be73" stroke="none">
         <circle cx="-147" cy="14" r="2.8"/><circle cx="-176" cy="-77" r="2.8"/>
         <circle cx="-163" cy="50" r="2.8"/><circle cx="-118" cy="-43" r="2"/>

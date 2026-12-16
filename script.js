@@ -49,6 +49,36 @@ if (document.body.classList.contains("home")) {
   window.addEventListener("pageshow", updateHeader);
 }
 
+// Play once on entry, then replay each study on hover or keyboard focus.
+if ("IntersectionObserver" in window && document.body.classList.contains("home")) {
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+  const drawings = document.querySelectorAll(".paper-art, .features .icon");
+  const play = drawing => {
+    if (!reducedMotion.matches) drawing.classList.add("is-playing");
+  };
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (entry.intersectionRatio < .4) continue;
+      play(entry.target);
+      observer.unobserve(entry.target);
+    }
+  }, { threshold: .4 });
+
+  reducedMotion.addEventListener("change", () => {
+    if (reducedMotion.matches) {
+      for (const drawing of drawings) drawing.classList.remove("is-playing");
+    }
+  });
+  for (const drawing of drawings) {
+    observer.observe(drawing);
+    drawing.addEventListener("animationend", () => drawing.classList.remove("is-playing"));
+    const paper = drawing.closest(".paper-item");
+    if (!paper) continue;
+    paper.addEventListener("pointerenter", () => play(drawing));
+    paper.addEventListener("focusin", () => play(drawing));
+  }
+}
+
 const dialog = document.querySelector(".film-dialog");
 if (dialog?.showModal) {
   const video = document.querySelector(".film video");

@@ -29,8 +29,8 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/source-serif-4-v14-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/ibm-plex-sans-v23-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=2026-12-16">
-  <script src="script.js?v=2026-12-16" defer></script>
+  <link rel="stylesheet" href="styles.css?v=2026-12-16.5">
+  <script src="script.js?v=2026-12-16.5" defer></script>
 </head>
 <body class="home">
   <a class="skip-link" href="#main">Skip to content</a>
@@ -78,7 +78,12 @@
         </div>
         <ul class="papers">
           <li class="paper-item">
-            <img src="assets/semiconductor.svg" loading="lazy" alt="" width="360" height="240">
+            <svg class="paper-art circuit" aria-hidden="true" viewBox="0 0 360 240" preserveAspectRatio="xMidYMid slice">
+              <image href="assets/semiconductor.svg?v=2" width="360" height="240"/>
+              <use class="signals" href="assets/semiconductor.svg?v=2#signals" opacity="0"/>
+              <rect class="core" transform="matrix(1 .5625 -1 .5625 180 114)" x="-45" y="-45" width="90" height="90"
+                    rx="1" stroke="#ffedb3" stroke-width="3" fill="#f3bd56" fill-opacity=".4" opacity="0"/>
+            </svg>
             <div>
               <p class="paper-meta">Master's thesis <span>&middot;</span> 2025</p>
               <h3><a href="research/semiconductor-formula/">A Formula for Investing in the Semiconductor Industry</a></h3>
@@ -87,7 +92,13 @@
             </div>
           </li>
           <li class="paper-item">
-            <img src="assets/renewable-energy.svg" loading="lazy" alt="" width="360" height="240">
+            <svg class="paper-art wind" aria-hidden="true" viewBox="0 0 360 240" preserveAspectRatio="xMidYMid slice">
+              <image href="assets/renewable-energy.svg?v=2" width="360" height="240"/>
+              <g transform="translate(303 122) scale(.34)"><use href="assets/renewable-energy.svg?v=2#rotor"/></g>
+              <g transform="translate(244 109) scale(.49)"><use href="assets/renewable-energy.svg?v=2#rotor" style="--sweep: 360deg"/></g>
+              <g transform="translate(169 111) scale(.63)"><use href="assets/renewable-energy.svg?v=2#rotor"/></g>
+              <g transform="translate(85 92) scale(.84)"><use href="assets/renewable-energy.svg?v=2#rotor" style="--sweep: 120deg"/></g>
+            </svg>
             <div>
               <p class="paper-meta">Bachelor's thesis <span>&middot;</span> 2024</p>
               <h3><a href="research/renewable-energy-formula/">A Formula for Investing in the Renewable Energy Sector</a></h3>

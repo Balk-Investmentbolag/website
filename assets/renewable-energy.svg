@@ -16,6 +16,8 @@
     <g id="turbine" fill="#dfe4d8" stroke="#1b3744" stroke-width=".8">
       <path d="M-1.6 0H1.6L4.1 120H-4.1Z"/>
       <path d="M0 0H1.6L4.1 120H0Z" fill="#8da7a6" stroke="none"/>
+    </g>
+    <g id="rotor" fill="#dfe4d8" stroke="#1b3744" stroke-width=".8">
       <g transform="rotate(21)">
         <use xlink:href="#blade"/>
         <use xlink:href="#blade" transform="rotate(120)"/>
