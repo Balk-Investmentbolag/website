@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Balk Invest</title>
-  <meta name="description" content="Balk Invest is a partnership in Umeå whose co-owners invest their own capital together: a concentrated portfolio of listed companies, selected through fundamental analysis and held for the long term.">
-  <meta name="theme-color" content="#fbfaf8">
+  <title>Balk Invest · Equity research and long-term investing</title>
+  <meta name="description" content="Balk Invest is a partnership in Umeå, Sweden. We study how profitability, growth and valuation relate to stock returns and use that research to invest our own capital.">
+  <meta name="theme-color" content="#0c1c30">
   <meta name="color-scheme" content="light">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Balk Invest">
-  <meta property="og:title" content="Balk Invest">
-  <meta property="og:description" content="Long-term investing, based on research. A partnership in Umeå whose co-owners invest their own capital together.">
+  <meta property="og:title" content="Balk Invest · Equity research and long-term investing">
+  <meta property="og:description" content="Balk Invest is a partnership in Umeå, Sweden. We study how profitability, growth and valuation relate to stock returns and use that research to invest our own capital.">
   <meta property="og:locale" content="en_GB">
   <link rel="canonical" href="https://balkinvest.se/">
   <meta property="og:url" content="https://balkinvest.se/">
@@ -25,194 +25,209 @@
   <link rel="icon" href="/favicon-96x96.png" sizes="96x96" type="image/png">
   <link rel="icon" href="/favicon-192x192.png" sizes="192x192" type="image/png">
   <link rel="icon" href="/favicon-512x512.png" sizes="512x512" type="image/png">
+  <link rel="icon" href="/assets/logo/icon-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="assets/fonts/source-serif-4-v14-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/ibm-plex-sans-v23-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=2026-11-16">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=2026-12-16">
+  <script src="script.js?v=2026-12-16" defer></script>
 </head>
-<body>
+<body class="home">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <div class="header-inner">
-      <!-- The platform's own mark and lettering, never redrawn or recoloured;
-           on white the B and BALK are the logo's navy, INVEST its gold. -->
+    <div class="wrap header-inner">
       <a href="#top" class="brand" aria-label="Balk Invest, back to the top">
-        <svg class="brand-mark" viewBox="13 4 79 92" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-          <path class="brand-b" fill="#1f3f77" fill-rule="evenodd" d="M20 27 L23 31 L25.5 38 L25 67.5 L15 93 L32 83 L49 94 L72 82 L86 67 L90 55 L86 42 L72 31 L84 22 L56 6 Z M62 82 L37 66 L43 62 L43 47.5 L50 45 L57 46 L66 52 L71 62 L70 72 Z M63 29.5 L43 42 L43 19 Z" />
-        </svg>
-        <span class="brand-text">
-          <span class="brand-line">Balk</span>
-          <span class="brand-line brand-line-accent">Invest</span>
-        </span>
+        <img src="assets/logo/logo-horizontal-dark.svg" alt="" width="127" height="47">
       </a>
-      <nav class="site-nav" aria-label="Sections">
-        <a href="#platform" class="nav-wide">Platform</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>
+        Menu <span aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="navigation" aria-label="Main">
         <a href="#research">Research</a>
+        <a href="#platform">Approach</a>
         <a href="#about">About</a>
         <a href="#results">Results</a>
-        <a href="#contact">Contact</a>
+        <a class="contact-link" href="#contact">Contact <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
       </nav>
     </div>
   </header>
 
   <main id="main">
     <section id="top" class="hero">
-      <div class="hero-copy">
-        <p class="kicker">Founded 2026 &middot; Umeå</p>
-        <h1>Long-term investing, based on research.</h1>
-        <p class="lede">Balk Invest is a partnership in Umeå whose co-owners invest their own capital together. The firm holds a concentrated portfolio of listed companies, selected through fundamental analysis and held for years.</p>
-        <a class="button button-gold" href="#platform">Watch the film</a>
-      </div>
-      <div class="hero-photo">
-        <img src="assets/hero.jpg" width="1920" height="1080" alt="Umeå at dusk: the city church above the Ume River" fetchpriority="high" decoding="async">
+      <img class="hero-photo" src="assets/hero.jpg" width="1920" height="1080" alt="Umeå at dusk, with the city church above the Ume River" fetchpriority="high">
+      <div class="wrap hero-inner">
+        <p class="kicker">Founded 2026 <span aria-hidden="true"></span> Umeå, Sweden</p>
+        <h1>Equity <em>research</em> for<br> long-term investing.</h1>
+        <p class="lede">We study how profitability, growth and valuation relate to stock returns. Our findings guide how we invest our own capital.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#research">Read our research <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
+          <a class="watch-link" href="#film"><span><svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.8a1 1 0 0 1 1.5-.86l13.6 8.2a1 1 0 0 1 0 1.72l-13.6 8.2a1 1 0 0 1-1.5-.86z"/></svg></span>Watch the film</a>
+        </div>
       </div>
     </section>
 
-    <section id="platform" class="section">
-      <p class="kicker">The platform</p>
-      <div class="rule"></div>
-      <h2>Every analysis and decision in one place.</h2>
-      <p>The firm's work runs on a platform developed in-house: the research on each company, every decision and its reasoning, the portfolio's daily value and risk, and the annual report to the co-owners.</p>
-      <figure class="film">
-        <div class="film-frame">
-          <video controls playsinline preload="none" poster="assets/film/poster.jpg" aria-label="Film: the Balk platform at work" aria-describedby="film-caption">
-            <!-- 4K for large screens, 1080p for phones and small tablets. -->
-            <source src="assets/film/balk-reel-4k.mp4" type="video/mp4" media="(min-width: 1200px)">
-            <source src="assets/film/balk-reel-1080p.mp4" type="video/mp4">
-            Your browser cannot play this film.
-          </video>
-          <button type="button" class="film-play" hidden aria-label="Play the film">
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 5.2v13.6L19 12z" /></svg>
+    <section id="research" class="section research">
+      <div class="wrap">
+        <div class="research-intro">
+          <div>
+            <p class="kicker">Research</p>
+            <h2>Published studies</h2>
+          </div>
+          <p>Do more profitable companies deliver higher stock returns? In two economics theses, Oskar Andersson tested that relationship and examined how much of the return reflected market risk.</p>
+        </div>
+        <ul class="papers">
+          <li class="paper-item">
+            <img src="assets/semiconductor.svg" loading="lazy" alt="" width="360" height="240">
+            <div>
+              <p class="paper-meta">Master's thesis <span>&middot;</span> 2025</p>
+              <h3><a href="research/semiconductor-formula/">A Formula for Investing in the Semiconductor Industry</a></h3>
+              <p>The study tested seven financial measures across 50 semiconductor companies from 2006 to 2022. Only return on assets consistently predicted subsequent stock returns.</p>
+              <span class="paper-link" aria-hidden="true">Read the findings <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></span>
+            </div>
+          </li>
+          <li class="paper-item">
+            <img src="assets/renewable-energy.svg" loading="lazy" alt="" width="360" height="240">
+            <div>
+              <p class="paper-meta">Bachelor's thesis <span>&middot;</span> 2024</p>
+              <h3><a href="research/renewable-energy-formula/">A Formula for Investing in the Renewable Energy Sector</a></h3>
+              <p>From 2018 to 2023, a simulated portfolio of six stocks selected for profitability and revenue growth beat the clean energy index. Its higher return was consistent with its exposure to market risk.</p>
+              <span class="paper-link" aria-hidden="true">Read the findings <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="platform" class="wrap section">
+      <div class="platform-intro">
+        <div>
+          <p class="kicker">Our approach</p>
+          <h2>How we test an idea</h2>
+          <p>We start with the published literature and our own research notes. Before testing an idea, we set out what we expect to find, which data we need and how we’ll measure the result.</p>
+          <p>We built Balk Research to test these ideas against historical data. We keep the sources and assumptions behind each result so we can retrace the analysis.</p>
+        </div>
+        <figure class="film" id="film">
+          <div class="film-frame">
+            <video controls playsinline preload="none" poster="assets/film/poster.jpg" aria-label="Balk’s research and portfolio tools" aria-describedby="film-caption">
+              <source src="assets/film/balk-reel-4k.mp4" type="video/mp4" media="(min-width: 1200px)">
+              <source src="assets/film/balk-reel-1080p.mp4" type="video/mp4">
+              Your browser cannot play this film.
+            </video>
+            <button type="button" class="film-play" hidden aria-label="Watch the film about our research and portfolio tools, 2 minutes 52 seconds">
+              <span><svg class="play-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.8a1 1 0 0 1 1.5-.86l13.6 8.2a1 1 0 0 1 0 1.72l-13.6 8.2a1 1 0 0 1-1.5-.86z"/></svg></span>
+              <time datetime="PT2M52S">2:52</time>
+            </button>
+          </div>
+          <figcaption id="film-caption">The film shows an earlier version of our software. The members and holdings are fictional. The market prices are real.</figcaption>
+        </figure>
+        <dialog class="film-dialog" aria-label="Balk’s research and portfolio tools">
+          <button type="button" class="film-close" aria-label="Close film" autofocus>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg>
           </button>
-        </div>
-        <figcaption id="film-caption">The film shows a demonstration firm: its owners and holdings are invented, but the market prices are real.</figcaption>
-      </figure>
-      <div class="points points-three">
+        </dialog>
+      </div>
+      <div class="features">
         <div>
-          <h3>Portfolio</h3>
-          <p>Every holding valued daily in kronor, with the return measured against the market's indices.</p>
-        </div>
-        <div>
-          <h3>Risk</h3>
-          <p>How the holdings move together, and how the portfolio has behaved when markets fell.</p>
+          <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M6 14l5-5 3.5 3.5L21 6m-5 0h5v5"/></svg>Markets</h3>
+          <p>How have stock market valuations changed as interest rates and inflation have risen or fallen?</p>
         </div>
         <div>
-          <h3>Research</h3>
-          <p>Financial statements, filings and ownership for listed companies, analysed with measures from academic research.</p>
+          <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21h20M4 21V10h5v11m0 0V3h6v18m0 0V7h5v14"/></svg>Industries</h3>
+          <p>When a company’s profit margins rise, are its competitors seeing the same improvement?</p>
         </div>
         <div>
-          <h3>Markets</h3>
-          <p>Indices, sectors, interest rates and inflation, with data from central banks and statistics agencies.</p>
+          <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 6 6M7.5 12v1m3-4v4m3-6v6"/></svg>Companies</h3>
+          <p>Where does a company reinvest its profits, and what return does it earn on that capital?</p>
         </div>
         <div>
-          <h3>Decisions</h3>
-          <p>Every decision recorded with its reasoning, then compared with what actually happened.</p>
+          <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M6 7h12M6 7l-4 9h8L6 7Zm12 0-4 9h8l-4-9ZM8 21h8M2 16q4 5 8 0m4 0q4 5 8 0"/></svg>Valuation</h3>
+          <p>How fast would the company’s cash flows need to grow to justify today’s share price?</p>
         </div>
         <div>
-          <h3>Reporting</h3>
-          <p>Each co-owner's share kept in units, the year-end close checked line by line, and a full annual report.</p>
+          <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7m8-10v5l4 2"/></svg>Backtesting</h3>
+          <p>How would the results change if we held the same stocks for years instead of rebalancing annually?</p>
+        </div>
+        <div>
+          <h3><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c-2.7 2-5 3-9 3v6c0 5 4 9 9 11 5-2 9-6 9-11V5c-4 0-6.3-1-9-3Z"/><path d="m8 12 3 3 5-6"/></svg>Market risk</h3>
+          <p>If a strategy beat its benchmark, how much of the difference can we explain by its exposure to market risk?</p>
         </div>
       </div>
     </section>
 
-    <section id="research" class="section">
-      <p class="kicker">Research</p>
-      <div class="rule"></div>
-      <h2>The research behind the approach.</h2>
-      <p>The firm's investment decisions rest on research, where questions are answered with data rather than assumptions. Studies are published here as they are completed.</p>
-      <ul class="papers">
-        <li class="paper-item">
-          <p class="paper-meta">Master's thesis<br>2025</p>
-          <div>
-            <h3><a href="research/semiconductor-formula/">A Formula for Investing in the Semiconductor Industry</a></h3>
-            <p>Which fundamentals predict semiconductor stock returns? Across fifty firms and seventeen years, return on assets is the one that holds up.</p>
-            <a class="paper-link" href="research/semiconductor-formula/">Read the summary</a>
-          </div>
-        </li>
-        <li class="paper-item">
-          <p class="paper-meta">Bachelor's thesis<br>2024</p>
-          <div>
-            <h3><a href="research/renewable-energy-formula/">A Formula for Investing in the Renewable Energy Sector</a></h3>
-            <p>Which fundamentals predict renewable energy stock returns? Return on assets and revenue growth, tested on a six-stock portfolio from 2018 to 2023.</p>
-            <a class="paper-link" href="research/renewable-energy-formula/">Read the summary</a>
-          </div>
-        </li>
-      </ul>
-    </section>
-
-    <section id="about" class="section">
-      <p class="kicker">About</p>
-      <div class="rule"></div>
-      <h2>A partnership, not a fund.</h2>
-      <p>Balk Invest is a simple partnership, an enkelt bolag under Swedish law. The co-owners invest their own capital together, and the firm takes no money from anyone else.</p>
-      <p>The analysis concerns the business rather than the share price, and every company faces the same question: would it be worth owning even if the stock market closed for five years?</p>
-      <div class="points points-four">
-        <div>
-          <h3>Long-term</h3>
-          <p>Holdings measured in years, not quarters.</p>
-        </div>
-        <div>
-          <h3>Concentrated</h3>
-          <p>A few companies analysed in depth, rather than a little of everything.</p>
-        </div>
-        <div>
-          <h3>Testable</h3>
-          <p>Every decision states what would prove it wrong, and is reviewed against the outcome.</p>
-        </div>
-        <div>
-          <h3>Open</h3>
-          <p>Every co-owner receives a full annual report, every year.</p>
-        </div>
+    <section id="about" class="wrap section about">
+      <div>
+        <p class="kicker">About Balk Invest</p>
+        <h2>How we invest</h2>
+        <p>Balk Invest is a simple partnership in Umeå, an <i lang="sv">enkelt bolag</i> under Swedish law. Our members invest only their own capital.</p>
+        <p>Research helps us decide which companies deserve a closer look. Before we invest, we ask whether we would still want to own the business if the stock market closed for five years.</p>
       </div>
+      <dl class="principles">
+        <div>
+          <dt>A focused portfolio</dt>
+          <dd>We hold a small number of listed companies so we can follow each one closely.</dd>
+        </div>
+        <div>
+          <dt>The case for investing</dt>
+          <dd>We record why we invest and what evidence would change our minds.</dd>
+        </div>
+        <div>
+          <dt>Reviewing our decisions</dt>
+          <dd>We compare each company’s results with the expectations we wrote down when we invested.</dd>
+        </div>
+        <div>
+          <dt>Annual reporting</dt>
+          <dd>Each member receives a full account of the year’s investments and results.</dd>
+        </div>
+      </dl>
     </section>
 
     <section id="results" class="results">
-      <div class="results-inner">
-        <p class="kicker kicker-light">Results</p>
-        <div class="rule"></div>
-        <h2>Measured against the market.</h2>
-        <p class="lede">The full figures are in the annual report. In brief:</p>
+      <div class="wrap section">
+        <p class="kicker">The partnership</p>
+        <h2>Portfolio results</h2>
+        <p class="lede">The portfolio return comes from our 2026 annual report. The portfolios in the studies above are historical simulations.</p>
         <div class="stats">
           <div class="stat">
             <!-- From the FY2026 annual report: the portfolio's time-weighted return, 15 July - 30 September 2026. -->
             <div class="stat-value">+2.19%</div>
-            <div class="stat-label">Return since start</div>
+            <div class="stat-label">Return from 15 July to 30 September 2026</div>
           </div>
           <div class="stat">
             <div class="stat-value">2026</div>
             <div class="stat-label">Founded</div>
           </div>
           <div class="stat">
-            <div class="stat-value">2</div>
-            <div class="stat-label">Co-owners</div>
+            <div class="stat-value">4</div>
+            <div class="stat-label">Members</div>
           </div>
         </div>
         <p class="notice">Time-weighted return on the investments from 15 July to 30 September 2026, before the firm's running costs. For comparison, the OMXS30 price index rose 3.21% from the firm's start on 13 July. Past returns are no guarantee of future returns.</p>
       </div>
     </section>
 
-
-    <section id="contact" class="section contact">
-      <p class="kicker">Contact</p>
-      <div class="rule"></div>
-      <h2>Get in touch.</h2>
-      <p>Questions about the research or about Balk Invest are welcome by e&#8209;mail.</p>
-      <a class="button button-gold" href="mailto:balkinvestmentbolag@gmail.com" title="balkinvestmentbolag@gmail.com" aria-label="E-mail Balk Invest at balkinvestmentbolag@gmail.com">Balk Invest</a>
+    <section id="contact" class="wrap section contact">
+      <div>
+        <p class="kicker">Contact</p>
+        <h2>Discuss the research</h2>
+        <p>Email us with questions about the data, methods or findings in our papers.</p>
+      </div>
+      <a class="email" href="mailto:balkinvestmentbolag@gmail.com" aria-label="Email Balk Invest">Balk Invest <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
     </section>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-brand">
-      <svg class="brand-mark" viewBox="13 4 79 92" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-        <path class="brand-b" fill="#1f3f77" fill-rule="evenodd" d="M20 27 L23 31 L25.5 38 L25 67.5 L15 93 L32 83 L49 94 L72 82 L86 67 L90 55 L86 42 L72 31 L84 22 L56 6 Z M62 82 L37 66 L43 62 L43 47.5 L50 45 L57 46 L66 52 L71 62 L70 72 Z M63 29.5 L43 42 L43 19 Z" />
-      </svg>
-      <span>&copy; 2026 Balk Invest</span>
-      <span aria-hidden="true">&middot;</span>
-      <a href="/privacy/">Privacy</a>
+    <div class="wrap">
+      <div class="footer-row">
+        <a class="brand" href="#top" aria-label="Balk Invest, home">
+          <img src="assets/logo/logo-horizontal.svg" alt="" width="112" height="41">
+        </a>
+        <span>&copy; 2026 Balk Invest</span>
+        <a href="/privacy/">Privacy</a>
+        <a class="to-top" href="#top">Back to top <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+      </div>
+      <p class="legal">Balk Invest is a simple partnership (enkelt bolag) in which the members invest their own capital together. We do not accept or manage capital for outside parties, we conduct no financial activity that requires authorisation, and we are not supervised by Finansinspektionen, the Swedish Financial Supervisory Authority. The content of this website is for information only: it is neither investment advice nor an offer to buy or sell securities.</p>
     </div>
-    <p class="legal">Balk Invest is a simple partnership (enkelt bolag) in which the co-owners invest their own capital together. We do not accept or manage capital for outside parties, we conduct no financial activity that requires authorisation, and we are not supervised by Finansinspektionen, the Swedish Financial Supervisory Authority. The content of this website is for information only: it is neither investment advice nor an offer to buy or sell securities.</p>
   </footer>
 
 </body>

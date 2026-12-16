@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 240">
+  <title>Semiconductor</title>
+  <defs>
+    <linearGradient id="board" x2="1" y2="1">
+      <stop stop-color="#213c52"/>
+      <stop offset="1" stop-color="#091727"/>
+    </linearGradient>
+    <linearGradient id="chip" x1="0" x2=".8" y2="1">
+      <stop stop-color="#365569"/>
+      <stop offset="1" stop-color="#112438"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" x2=".8" y2=".6">
+      <stop stop-color="#f8dfa0"/>
+      <stop offset="1" stop-color="#a67e48"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="18" patternUnits="userSpaceOnUse">
+      <path d="M0 0 32 18M0 18 32 0" stroke="#88a8bb" stroke-opacity=".22" stroke-width=".5"/>
+    </pattern>
+    <pattern id="etch" width="7" height="7" patternUnits="userSpaceOnUse">
+      <path d="M0 0V7M3.5 0V7" stroke="#bce3f4" stroke-opacity=".38" stroke-width=".7"/>
+    </pattern>
+    <g id="traces" fill="none" stroke="#83a6b8" stroke-width=".85">
+      <path d="M-60-50h-52l-42-42h-142M-60-43h-58l-34-34h-24M-60-36h-66l-24-24h-70l-50 50
+               M-60-29h-86l-16-16h-56M-60-22h-92l-9-9h-59l-31 31M-60-15h-122l-24 24h-42
+               M-60-8h-115l-27 27h-72M-60-1h-66l-15 15h-6M-60 6h-46l-32 32h-35l-40 40h-55
+               M-60 13h-39l-37 37h-27M-60 20h-27l-44 44h-33l-32 32h-102
+               M-60 27h-14l-52 52h-32l-31 31h-92M-60 34h-9l-22 22M-60 41h-3l-21 21"/>
+      <path stroke="#d4b46a" d="M-60-36h-66l-24-24h-70M-60-8h-115l-27 27h-72M-60 20h-27l-44 44h-33l-32 32h-102"/>
+      <g fill="#e1be73" stroke="none">
+        <circle cx="-147" cy="14" r="2.8"/><circle cx="-176" cy="-77" r="2.8"/>
+        <circle cx="-163" cy="50" r="2.8"/><circle cx="-118" cy="-43" r="2"/>
+      </g>
+    </g>
+    <g id="pins">
+      <path d="M-57 0v12h-9v4h12V0" fill="#806437"/>
+      <path d="M-61 0v11h-7v3h12V0" fill="url(#metal)"/>
+      <path d="M-61 1h5M-61 11h5" stroke="#fddc95" stroke-width="1.25"/>
+    </g>
+    <g id="contacts">
+      <use xlink:href="#pins"/>
+      <use xlink:href="#pins" x="7" y="3.94"/>
+      <use xlink:href="#pins" x="14" y="7.88"/>
+      <use xlink:href="#pins" x="21" y="11.82"/>
+    </g>
+    <g id="edge">
+      <use xlink:href="#contacts"/>
+      <use xlink:href="#contacts" x="28" y="15.75"/>
+      <use xlink:href="#contacts" x="56" y="31.5"/>
+      <use xlink:href="#contacts" x="84" y="47.25"/>
+    </g>
+    <g id="blocks" stroke="#d9b677" stroke-width="1">
+      <rect x="3" y="3" width="18" height="30" fill="url(#etch)"/>
+      <rect x="24" y="3" width="9" height="13"/>
+      <rect x="24" y="19" width="9" height="14"/>
+      <path d="M6 3H17M3 9H21M3 20H21M3 25H21" stroke-width=".6"/>
+    </g>
+  </defs>
+  <path fill="url(#board)" d="M0 0h360v240H0z"/>
+  <path fill="url(#grid)" d="M0 0h360v240H0z"/>
+  <g transform="matrix(.92 .5175 -.92 .5175 180 134)">
+    <use xlink:href="#traces"/><use xlink:href="#traces" transform="rotate(90)"/>
+    <use xlink:href="#traces" transform="rotate(180)"/><use xlink:href="#traces" transform="rotate(270)"/>
+  </g>
+  <path d="m60 114 120-67.5 120 67.5v17L180 199 60 131Z" fill="#091522" stroke="#879fb0"/>
+  <path d="m60 114 120 67.5v17L60 131Z" fill="#263e50"/>
+  <g transform="translate(130 126)">
+    <use xlink:href="#edge"/>
+    <use xlink:href="#edge" transform="translate(100) scale(-1 1)"/>
+  </g>
+  <g transform="matrix(1 .5625 -1 .5625 180 114)" stroke="#d7bb83" fill="none">
+    <rect x="-60" y="-60" width="120" height="120" rx="3" fill="url(#chip)"/>
+    <rect x="-53" y="-53" width="106" height="106" rx="2" stroke="#93adbb" stroke-dasharray="2 2"/>
+    <rect x="-45" y="-45" width="90" height="90" rx="1" stroke-width="2" fill="#0f2436"/>
+    <rect x="-40" y="-40" width="80" height="80" rx="1" stroke-width=".7"/>
+    <use xlink:href="#blocks"/><use xlink:href="#blocks" transform="rotate(90)"/>
+    <use xlink:href="#blocks" transform="rotate(180)"/><use xlink:href="#blocks" transform="rotate(270)"/>
+    <circle cx="-50" cy="50" r="2" fill="#edd08e"/>
+  </g>
+</svg>

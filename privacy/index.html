@@ -14,43 +14,39 @@
   <link rel="icon" href="/favicon-96x96.png" sizes="96x96" type="image/png">
   <link rel="icon" href="/favicon-192x192.png" sizes="192x192" type="image/png">
   <link rel="icon" href="/favicon-512x512.png" sizes="512x512" type="image/png">
+  <link rel="icon" href="/assets/logo/icon-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/source-serif-4-v14-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/ibm-plex-sans-v23-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=2026-11-16">
+  <link rel="stylesheet" href="/styles.css?v=2026-12-16">
+  <script src="/script.js?v=2026-12-16" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <div class="header-inner">
-      <!-- The platform's own mark and lettering, never redrawn or recoloured;
-           on white the B and BALK are the logo's navy, INVEST its gold. -->
+    <div class="wrap header-inner">
       <a href="/" class="brand" aria-label="Balk Invest, home">
-        <svg class="brand-mark" viewBox="13 4 79 92" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-          <path class="brand-b" fill="#1f3f77" fill-rule="evenodd" d="M20 27 L23 31 L25.5 38 L25 67.5 L15 93 L32 83 L49 94 L72 82 L86 67 L90 55 L86 42 L72 31 L84 22 L56 6 Z M62 82 L37 66 L43 62 L43 47.5 L50 45 L57 46 L66 52 L71 62 L70 72 Z M63 29.5 L43 42 L43 19 Z" />
-        </svg>
-        <span class="brand-text">
-          <span class="brand-line">Balk</span>
-          <span class="brand-line brand-line-accent">Invest</span>
-        </span>
+        <img src="/assets/logo/logo-horizontal.svg" alt="" width="127" height="47">
       </a>
-      <nav class="site-nav" aria-label="Sections">
-        <a href="/#platform" class="nav-wide">Platform</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>
+        Menu <span aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="navigation" aria-label="Main">
         <a href="/#research">Research</a>
+        <a href="/#platform">Approach</a>
         <a href="/#about">About</a>
         <a href="/#results">Results</a>
-        <a href="/#contact">Contact</a>
+        <a class="contact-link" href="/#contact">Contact <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
       </nav>
     </div>
   </header>
 
   <main id="main" class="article">
-    <a class="back-link" href="/">&larr; Home</a>
+    <a class="back-link" href="/"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg> Home</a>
 
     <header class="article-header">
       <p class="kicker">Privacy</p>
-      <div class="rule"></div>
       <h1>How this website handles personal data.</h1>
     </header>
 
@@ -71,27 +67,29 @@
 
     <section class="article-section" aria-labelledby="rights">
       <h2 id="rights">Your rights</h2>
-      <p>You can ask what personal data we hold about you, and have it corrected or erased, by writing to <a href="mailto:balkinvestmentbolag@gmail.com">balkinvestmentbolag@gmail.com</a>. If you are not satisfied with how we handle it, you can complain to the Swedish Authority for Privacy Protection (Integritetsskyddsmyndigheten, IMY).</p>
+      <p>You can ask what personal data we hold about you, and have it corrected or erased, by writing to <a href="mailto:balkinvestmentbolag@gmail.com" aria-label="Email Balk Invest">Balk Invest</a>. If you are not satisfied with how we handle it, you can complain to the Swedish Authority for Privacy Protection (Integritetsskyddsmyndigheten, IMY).</p>
     </section>
 
     <section class="article-section" aria-labelledby="responsible">
       <h2 id="responsible">Who is responsible</h2>
-      <p>Balk Invest, a simple partnership in Umeå, Sweden.<br><a href="mailto:balkinvestmentbolag@gmail.com">balkinvestmentbolag@gmail.com</a></p>
+      <p><a href="mailto:balkinvestmentbolag@gmail.com" aria-label="Email Balk Invest">Balk Invest</a>, a simple partnership in Umeå, Sweden.</p>
     </section>
 
     <p class="article-note">Last updated 2 October 2026.</p>
   </main>
 
   <footer class="site-footer">
-    <div class="footer-brand">
-      <svg class="brand-mark" viewBox="13 4 79 92" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-        <path class="brand-b" fill="#1f3f77" fill-rule="evenodd" d="M20 27 L23 31 L25.5 38 L25 67.5 L15 93 L32 83 L49 94 L72 82 L86 67 L90 55 L86 42 L72 31 L84 22 L56 6 Z M62 82 L37 66 L43 62 L43 47.5 L50 45 L57 46 L66 52 L71 62 L70 72 Z M63 29.5 L43 42 L43 19 Z" />
-      </svg>
-      <span>&copy; 2026 Balk Invest</span>
-      <span aria-hidden="true">&middot;</span>
-      <a href="/privacy/" aria-current="page">Privacy</a>
+    <div class="wrap">
+      <div class="footer-row">
+        <a class="brand" href="/" aria-label="Balk Invest, home">
+          <img src="/assets/logo/logo-horizontal.svg" alt="" width="112" height="41">
+        </a>
+        <span>&copy; 2026 Balk Invest</span>
+        <a href="/privacy/" aria-current="page">Privacy</a>
+        <a class="to-top" href="#main">Back to top <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+      </div>
+      <p class="legal">Balk Invest is a simple partnership (enkelt bolag) in which the members invest their own capital together. We do not accept or manage capital for outside parties, we conduct no financial activity that requires authorisation, and we are not supervised by Finansinspektionen, the Swedish Financial Supervisory Authority. The content of this website is for information only: it is neither investment advice nor an offer to buy or sell securities.</p>
     </div>
-    <p class="legal">Balk Invest is a simple partnership (enkelt bolag) in which the co-owners invest their own capital together. We do not accept or manage capital for outside parties, we conduct no financial activity that requires authorisation, and we are not supervised by Finansinspektionen, the Swedish Financial Supervisory Authority. The content of this website is for information only: it is neither investment advice nor an offer to buy or sell securities.</p>
   </footer>
 
 </body>
